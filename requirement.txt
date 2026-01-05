@@ -1,0 +1,7 @@
+openai
+#langchain
+langchain==0.0.349
+#google-search-results
+streamlit
+python-dotenv
+langchain-groq
